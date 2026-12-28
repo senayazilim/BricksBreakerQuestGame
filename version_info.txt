@@ -1,0 +1,48 @@
+================================================================================
+BRICKS BREAKER QUEST - VERSION HISTORY / SURUM GECMISI
+================================================================================
+Package ID : com.senayazilim.bricksbreakerapp
+Publisher  : Sena Yazilim (info@senayazilim.com)
+Web        : https://senayazilim.com/products/BricksBreakerQuestGame
+Repository : https://github.com/senayazilim/BricksBreakerQuestGame
+================================================================================
+
+[v1.0.0] - 2026-12-28 (Initial Public Release / Ilk Kararli Surum)
+--------------------------------------------------------------------------------
+- Tum beta gelistirme asamalari birlestirilerek ilk kararli Android (.APK) surumu yayinlandi.
+- Kurumsal paket kimligi com.senayazilim.bricksbreakerapp ve iletisim info@senayazilim.com olarak yapilandirildi.
+- Hakkinda ekranina urun bilgi sayfasi baglantisi (https://senayazilim.com/products/BricksBreakerQuestGame) eklendi.
+- Ozel 1024x1024 uygulama simgesi (Default, Windows ve Android) tanimlandi.
+- Gorevler & Basarimlar ekrani satir yukseklikleri ve metin yerlesimleri optimize edildi.
+
+[v0.6.0-beta] - Beta 6: Daily Quests, Achievements & Persistent Statistics
+--------------------------------------------------------------------------------
+- Gunluk Gorevler: UTC tarihine gore her gun otomatik yenilenen 5 gunluk gorev (100 tugla kir, 10 dalga tamamla, 500 hasar ver, 5 yukseltme sec, 3 lazer pickup kullan) ve bagimsiz Gorev Puani odul sistemi eklendi.
+- Basarimlar: 6 kalici basarim (Ilk 10 Dalga, Binlik Yikim, Yukseltme Koleksiyoncusu, Top Firtinasi, Derin Sefer, Yikim Gucu) ve oynanisi bolmeyen ust Toast bildirim banner'i eklendi.
+- Oyun Istatistikleri: 8 kalici istatistik (toplam oyun, kirilan tugla, ulasilan/en yuksek dalga, atilan top, verilen hasar, secilen yukseltme, toplam oyun suresi) ve atomik JSON kayit yoneticisi (SaveManager, .tmp + .bak kurtarma) eklendi.
+
+[v0.5.0-beta] - Beta 5: Localization (TR/EN), Settings & About
+--------------------------------------------------------------------------------
+- Calisma aninda Turkce / Ingilizce dil degistirme ve PlayerPrefs kalici dil tercihi eklendi.
+- Dinamik TextMeshPro fallback fontu ile tam Turkce karakter destegi saglandi.
+- Mevcut AudioManager ile senkron Ayarlar ekrani, Hakkinda / Telif Hakki ekrani ve modal acildiginda fizigi guvenle duraklatan MenuOverlayController eklendi.
+
+[v0.4.0-beta] - Beta 4: Procedural Audio, Mobile Safe Area & Build Pipeline
+--------------------------------------------------------------------------------
+- 7 yerlesik prosedurel PCM ses efekti, kombo pitch artisi ve kalici sessize alma ayari eklendi.
+- 9:16 dikey ekran olcekleme (CameraScaler), Android/iOS centik korumasi (SafeAreaFitter) ve tek tik Windows/Android derleme araclari eklendi.
+
+[v0.3.0-beta] - Beta 3: Roguelike Upgrade System
+--------------------------------------------------------------------------------
+- Her 3 tamamlanan dalgada bir sunulan agirlikli-rastgele 3'lu yukseltme karti secimi eklendi.
+- 6 yukseltme karti (+2 Extra Balls, +1 Ball Power, Rapid Volley, Explosive Impact, Piercing Balls, Double Damage), nadirlik kademeleri ve istif takibi eklendi.
+
+[v0.2.0-beta] - Beta 2: Wave Progression, Board Pickups & Visual Feedback
+--------------------------------------------------------------------------------
+- 7 sutunlu dinamik dalga uretici, artan tugla cani, 2x HP dayanikli tuglalar, yumusak satir kayma animasyonu ve tehlike cizgisi kontrolu eklendi.
+- Tahta uzeri +1 Ekstra Top ve Yatay/Dikey Lazer kureleri, dinamik HP renk gradyani, vurus ziplamasi ve parcacik efektleri eklendi.
+
+[v0.1.0-beta] - Beta 1: Core Brick Breaker Prototype
+--------------------------------------------------------------------------------
+- Unity 6 (2D URP, C#) temel oyun dongusu, sapanla nisan alma + yansimali yorunge cizgisi, klavye kontrolleri ve hizli top geri cagirma (Fast Recall) gelistirildi.
+- Sabit hizli Unity 6 2D top fizigi (Rigidbody2D.linearVelocity), sonsuz yatay sekme korumasi ve sifir-GC ObjectPool<T> mimarisi kuruldu.
